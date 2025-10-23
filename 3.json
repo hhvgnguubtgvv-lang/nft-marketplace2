@@ -1,0 +1,11 @@
+{
+  "name": "NFT #1",
+  "description": "My Awesome NFT", 
+  "image": "https://tse1.mm.bing.net/th/id/OIP.UCwRVKFQAChAAikc2JN5WwHaEK?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3",
+  "attributes": [
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}
